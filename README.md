@@ -14,7 +14,7 @@ Este repositório existe para que a cartilha "circule, seja adaptada e melhore c
 | Formato | Para quê serve | Link |
 |---|---|---|
 | 📄 "PDF" | Leitura, impressão e compartilhamento rápido | [Baixar PDF](https://github.com/JGrigolo/Cartilha---Projetos-CUlturais/blob/main/Cartilha%20do%20Agente%20Cultural.odg) |
-| ✏️ "ODT" (editável) | Abrir no LibreOffice, Google Docs ou Word e adaptar | [Baixar ODT]([https://raw.githubusercontent.com/JGrigolo/Cartilha---Projetos-CUlturais/main/Cartilha%20do%20Agente%20Cultural.odg) |
+| ✏️ "ODT" (editável) | Abrir no LibreOffice, Google Docs ou Word e adaptar | [Baixar ODT](https://raw.githubusercontent.com/JGrigolo/Cartilha---Projetos-CUlturais/main/Cartilha%20do%20Agente%20Cultural.odg) |
 
 > O "ODT" é um formato aberto (OpenDocument). Com ele, você pode traduzir, complementar com exemplos locais, ajustar a linguagem para sua comunidade e criar sua própria versão da cartilha.
 
