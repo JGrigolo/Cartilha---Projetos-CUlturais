@@ -86,7 +86,7 @@ Esta cartilha nasceu para ser um recurso aberto. Se você a adaptou para sua cid
 
 ## 🏷️ Tópicos sugeridos
 
-`cartilha` · `agente-cultural` · `projetos-culturais` · `editais` · `cultura` · `cc-by-nc-sa` · `open-document` · `odt`
+`cartilha` · `agente-cultural` · `projetos-culturais` · `editais` · `cultura` · `cc-by-nc-sa` · `open-document` · `odg`
 
 ---
 
