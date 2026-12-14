@@ -1,4 +1,4 @@
-# Cartilha---Projetos-CUlturais
+# Cartilha---Projetos-Culturais
 Cartilha do Agente Cultural — guia prático e editável para projetos culturais. CC BY-NC-SA.
 
  "Um guia aberto, editável e gratuito para transformar ideias em projetos culturais."
