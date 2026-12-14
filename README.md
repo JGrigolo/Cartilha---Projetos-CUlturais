@@ -15,6 +15,7 @@ Este repositório existe para que a cartilha "circule, seja adaptada e melhore c
 |---|---|---|
 | 📄 "PDF" | Leitura, impressão e compartilhamento rápido | [Baixar PDF](https://raw.githubusercontent.com/JGrigolo/Cartilha---Projetos-CUlturais/main/Cartilha%20do%20Agente%20Cultural.pdf) |
 | ✏️ "ODG" (editável) | Abrir no LibreOffice, Google Docs, Inkscape, etc. | [Baixar ODG](https://raw.githubusercontent.com/JGrigolo/Cartilha---Projetos-CUlturais/main/Cartilha%20do%20Agente%20Cultural.odg) |
+| 🏷️ "Canvas" (editável) | Crie uma conta edite online no Canvas ! Lin: .[CANVAS]_(https://canva.link/9ruj9isofi711mw) |
 
 > O "ODG" é um formato aberto (OpenGraphics). Com ele, você pode traduzir, complementar com exemplos locais, ajustar a linguagem para sua comunidade e criar sua própria versão da cartilha.
 
